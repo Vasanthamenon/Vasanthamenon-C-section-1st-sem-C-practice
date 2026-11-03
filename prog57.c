@@ -11,7 +11,7 @@ int main()
  int even=0,odd=0;
  for(int i=0;i<n;i++)
  {
-  if(are[i]%2==0)
+  if(arr[i]%2==0)
   {even++;}
   else
   {odd++;}
